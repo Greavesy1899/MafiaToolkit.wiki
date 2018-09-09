@@ -37,6 +37,17 @@ The game library is divided into many sub-libraries
 * SetVector
 ### EntityWrapper:
 * GetEntityByName
+### Game:
+* AddScore
+* AtsSignal
+* AwardDLCMedal
+* AwardMedal
+* ChangePlayerModel
+* ChangePlayerModelByShopID
+* CreateAmmoActorAction
+* CreateBlocker
+* CreateCleanEntity
+* CreateFoodActorAction
 
 
 
