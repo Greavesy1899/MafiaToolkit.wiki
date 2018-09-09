@@ -1,1 +1,1 @@
-Lua API
+[Lua API Documentation](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/Lua-API)
