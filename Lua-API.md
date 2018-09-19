@@ -8,7 +8,7 @@ The documentation is listed alphabetically first by core library, then by librar
 ## AI Library:
 Responsible for controlling character AI and is divided into sub-libraries.
 ### Police:
-* [SetDensity](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SetDensity)
+* SetDensity
 * SetDensityMax
 * ClearKnownCars
 
@@ -16,27 +16,27 @@ Responsible for controlling character AI and is divided into sub-libraries.
 The game library is divided into many sub-libraries
 ### CameraManager:
 * [GetPlayerMainCamera](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/GetPlayerMainCamera)
-* SetSensitivityMultiplier
-* SimpleShake
+* [SetSensitivityMultiplier](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SetSensitivityMultiplier)
+* [SimpleShake](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SimpleShake)
 ### Datastore:
 * ClearTemporaryVariables
 * DelVaraible
-* GetBool
+* [GetBool](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/GetBool)
 * GetGuid
-* GetNumber
-* GetString
+* [GetNumber](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/GetNumber)
+* [GetString](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/GetString)
 * GetVariableType
 * GetVector
 * IsVariableExist
 * IsVariableTemporary
-* SetBool
+* [SetBool](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SetBool)
 * SetGuid
-* SetNumber
-* SetString
+* [SetNumber](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SetNumber)
+* [SetString](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SetString)
 * SetVariableTemporary
 * SetVector
 ### EntityWrapper:
-* GetEntityByName
+* [GetEntityByName](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/GetEntityByName)
 ### Game:
 * [AddScore](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/AddScore)
 * AtsSignal
@@ -68,17 +68,17 @@ The game library is divided into many sub-libraries
 * LodingFinishedNotify
 * MassActivate
 * MassDeactivate
-* PlayMusic
+* [PlayMusic](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/PlayMusic)
 * RtRQuestCancel
 * RtRQuestEnd
 * RtRQuestStart
-* SaveGame
+* [SaveGame](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SaveGame)
 * SetCurrentStoryID
-* ShowModel
+* [ShowModel](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/ShowModel)
 * SkipLoadingSavingIndicatorDelay
-* SoundFadeIn
-* SoundFadeOut
-* StopMusic
+* [SoundFadeIn](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SoundFadeIn)
+* [SoundFadeOut](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SoundFadeOut)
+* [StopMusic](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/StopMusic)
 * UpdateDLCPresence
 * UpdatePresenceMessage
 * UpdatePresenceParam
@@ -96,7 +96,7 @@ The game library is divided into many sub-libraries
 * RemoveCar
 * SetMaxGaragePlaces
 ### GFX:
-* SetWeatherTemplate
+* [SetWeatherTemplate](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SetWeatherTemplate)
 ### Highlighting:
 * AddHighlighting
 ### HUD:
