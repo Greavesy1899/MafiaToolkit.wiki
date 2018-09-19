@@ -9,5 +9,5 @@
 Returns a integer value.
 ### Example:	
 ~~~~ lua
-game.cameramanager:GetNumber("m2toolkit")
+game.datastore:GetNumber("m2toolkit")
 ~~~~ 
