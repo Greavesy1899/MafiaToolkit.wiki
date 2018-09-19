@@ -1,6 +1,6 @@
 | Mandatory  | Headers |
 | ------------- | ------------- |
-| Syntax  | `AddScore(bool ?, int amount)`  |
+| Syntax  | `AddScore(bool ?, integer amount)`  |
 | Returns  | Null  |
 | Library  | Game  |
 | Core  | Game  |
