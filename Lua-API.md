@@ -8,7 +8,7 @@ The documentation is listed alphabetically first by core library, then by librar
 ## AI Library:
 Responsible for controlling character AI and is divided into sub-libraries.
 ### Police:
-* SetDensity
+* [SetDensity](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/SetDensity)
 * SetDensityMax
 * ClearKnownCars
 
