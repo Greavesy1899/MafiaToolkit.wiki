@@ -9,5 +9,5 @@
 Returns a boolean value.
 ### Example:	
 ~~~~ lua
-game.cameramanager:GetBool("m2toolkit")
+game.datastore:GetBool("m2toolkit")
 ~~~~ 
