@@ -15,8 +15,7 @@ Responsible for controlling character AI and is divided into sub-libraries.
 ## Game Library:
 The game library is divided into many sub-libraries
 ### CameraManager:
-* [GetPlayerMainCamera]
-(https://github.com/Greavesy1899/Mafia2Toolkit/wiki/GetPlayerMainCamera)
+* [GetPlayerMainCamera](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/GetPlayerMainCamera)
 * SetSensitivityMultiplier
 * SimpleShake
 ### Datastore:
