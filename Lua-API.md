@@ -38,11 +38,11 @@ The game library is divided into many sub-libraries
 ### EntityWrapper:
 * GetEntityByName
 ### Game:
-* AddScore
+* [AddScore](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/AddScore)
 * AtsSignal
 * AwardDLCMedal
 * AwardMedal
-* ChangePlayerModel
+* [ChangePlayerModel](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/ChangePlayerModel)
 * ChangePlayerModelByShopID
 * CreateAmmoActorAction
 * CreateBlocker
@@ -53,7 +53,7 @@ The game library is divided into many sub-libraries
 * CreateSuitActorAction
 * CreateWeaponActorAction
 * DbgToolActorInfo
-* DisableTranslocator
+* [DisableTranslocator](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/DisableTranslocator)
 * GetActivePlayer
 * GetMissionTime
 * GetPlatform
@@ -85,7 +85,7 @@ The game library is divided into many sub-libraries
 ### Garage:
 * AbandonCar
 * AbandonCars
-* CheatAddCar
+* [CheatAddCar](https://github.com/Greavesy1899/Mafia2Toolkit/wiki/CheatAddCar)
 * CheatAddCarColor
 * CheatAddCars
 * DespawnAll
