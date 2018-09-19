@@ -1,6 +1,6 @@
 | Mandatory  | Headers |
 | ------------- | ------------- |
-| Syntax  | `GetBool(string)`  |
+| Syntax  | `GetBool(string name)`  |
 | Returns  | Boolean  |
 | Library  | Datastore  |
 | Core  | Game  |
