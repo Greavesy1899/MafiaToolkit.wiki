@@ -11,4 +11,4 @@ Changes the player model, all player models are located in the FrameNameTable fr
 ~~~~ lua
 game.game:ChangePlayerModel("VITUKL", -1)
 ~~~~ 
-**Note: **Before changing the player model, you need to lock the player's position
+**Note:** Before changing the player model, you need to lock the player's position
