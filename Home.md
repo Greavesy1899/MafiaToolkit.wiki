@@ -1,6 +1,4 @@
-Mafia 2 is a game developed by 2K Czech and is built upon their engine called "Illusion". 
-
-This repository includes a fan-made "toolkit" which allows modders to modify this game in ways which weren't able to be done before. Inside this toolkit features many things; a library, which allows programmers to build their own programs, a 3DS Max plugin to allow the modification of models and programs built to enable the use of the library, and allow modding.
+Mafia II is a game developed by 2K Czech and is built upon their engine called the "Illusion Engine". 
 
 ### Download
 
