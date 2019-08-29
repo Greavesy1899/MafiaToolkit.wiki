@@ -1,6 +1,6 @@
 # Translocator Object group 8
 
-**Object group 6 in translokator file is a group containing glows (only glows without lamp models)**
+**Object group 8 in translokator file is a group containing glows (only glows without lamp models)**
 
 ### Article AON means Always ON i.e. glow appears in day and night (every weather set). Glow objects without that article will appear only in night, they do not differ from each other in any way, so in few examples I added screenshot of AON version only.
 
