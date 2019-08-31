@@ -1,6 +1,6 @@
 # Translocator Object group 3
 
-Object group 5 in translokator file is a group containing gates and newsstand kiosk.
+Object group 3 in translokator file is a group containing gates and newsstand kiosk.
 
 **Warning - Objects with name starting with the word green_ probably ALWAYS use textures from greenfield.sds archive file, so if you have black textures after adding that object to the game then copy texture files from archive greenfield.sds to city_crash.sds archive and also add names of them to XML file in city_crash.sds archive file.**
 
