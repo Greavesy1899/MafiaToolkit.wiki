@@ -46,3 +46,5 @@ At this stage, you can enable with vertex attributes to store in the buffers. Th
 If no errors occur, then the model will be visible in the Map Editor at the origin. (0, 0, 0). You can edit the transform of the model by selecting the 'Edit Transform' tab. To make sure the game acknowledges the new model, you will need to update the parents for the frame. This can be done by right-clicking on the frame in the 'Scene Outliner' panel, clicking 'Frame Actions' and updating the parents. The parent system for Frames is a little complicated. Parent 2 should reference a scene or the root of the Actor frame, while Parent 1 should be used only if it need to be a nested child or an Actor frame. If your model uses new materials, you will need to add them into the material libraries and then add the textures into the SDS archive. 
 
 # Troubleshooting Tips:
+
+If you are struggling with importing models, join the discord or create a new issue and upload the model you attempted to import. 
