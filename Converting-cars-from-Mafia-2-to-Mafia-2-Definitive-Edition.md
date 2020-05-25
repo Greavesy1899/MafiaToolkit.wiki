@@ -20,7 +20,7 @@ Then save mtl file, and merge with default.mtl
 
 My car is like chameleon now, car paint is weird. What to do?!
 Car from Mafia 2 Classic that you want to replace is lack of some mip files/basic textures are another.
-You need to copy all dds files from extracted original Mafia 2 Definitive Edition model and copy & replace to your extracted modded car. Copy and replace/paste entries responsible for textures in sdscontent.xml too.
+You need to copy all dds files from extracted original Mafia 2 Definitive Edition model and copy & replace to your extracted modded car. Copy and replace/paste entries responsible for textures in sdscontent.xml too. **I mean all original textures entires.**
 
 ![](https://i.imgur.com/eKSws66.jpg)
 
