@@ -2,12 +2,12 @@ Lua
 
 game.game:GetActivePlayer():SetAnimStyle("melee","default") ("panic","default") ("common","default") 
 
-<melee>
+      <melee>
       <style name="default" animSet="1" />
       <style name="KugnfuStyle" animSet="31" />
       <style name="HeavyStyle" animSet="32" />
       <style name="LightStyle" animSet="33" />
-</melee>
+      <melee>
 
     <panic>
       <style name="default" animSet="1" />
