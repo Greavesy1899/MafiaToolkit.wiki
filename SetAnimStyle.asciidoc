@@ -33,8 +33,7 @@ game.game:GetActivePlayer():SetAnimStyle("melee","default") ("panic","default") 
       <style name="HenrySneakA" animSet="162" />
       <style name="HenrySneakB" animSet="163" />
     </weapon>
-
-</common>
+<common>
       <style name="default" animSet="1" />
       <style name="Injury" animSet="13" />
       <style name="ManColdWeapon" animSet="38" />
@@ -121,4 +120,4 @@ game.game:GetActivePlayer():SetAnimStyle("melee","default") ("panic","default") 
       <style name="WomanWinterHandCollar" animSet="170" />
       <style name="WomanWinterHandbag" animSet="171" />
       <style name="GuardWalkQuick" animSet="172" />
-    </common>
+      <common>
