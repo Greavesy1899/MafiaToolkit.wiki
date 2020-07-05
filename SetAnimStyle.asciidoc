@@ -34,7 +34,8 @@ game.game:GetActivePlayer():SetAnimStyle("melee","default") ("panic","default") 
       <style name="HenrySneakB" animSet="163" />
     </weapon>
 
-<style name="default" animSet="1" />
+</common>
+      <style name="default" animSet="1" />
       <style name="Injury" animSet="13" />
       <style name="ManColdWeapon" animSet="38" />
       <style name="Camelot" animSet="47" />
