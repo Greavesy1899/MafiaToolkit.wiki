@@ -1,0 +1,123 @@
+Lua
+
+game.game:GetActivePlayer():SetAnimStyle("melee","default") ("panic","default") ("common","default") 
+
+<melee>
+      <style name="default" animSet="1" />
+      <style name="KugnfuStyle" animSet="31" />
+      <style name="HeavyStyle" animSet="32" />
+      <style name="LightStyle" animSet="33" />
+</melee>
+
+    <panic>
+      <style name="default" animSet="1" />
+      <style name="Main" animSet="40" />
+      <style name="Man1Standing" animSet="41" />
+      <style name="Man2Standing" animSet="42" />
+      <style name="Man3Standing" animSet="43" />
+      <style name="Woman1Standing" animSet="44" />
+      <style name="Woman2Standing" animSet="45" />
+      <style name="Woman3Standing" animSet="46" />
+      <style name="Man1" animSet="204" />
+      <style name="Man2" animSet="205" />
+      <style name="Man3" animSet="206" />
+      <style name="Woman1" animSet="207" />
+      <style name="Woman2" animSet="208" />
+      <style name="Woman3" animSet="209" />
+    </panic>
+<weapon>
+      <style name="default" animSet="1" />
+      <style name="CorporalThompson" animSet="57" />
+      <style name="resistanceRifle" animSet="58" />
+      <style name="soldierRifle" animSet="59" />
+      <style name="HenrySneakA" animSet="162" />
+      <style name="HenrySneakB" animSet="163" />
+    </weapon>
+
+<style name="default" animSet="1" />
+      <style name="Injury" animSet="13" />
+      <style name="ManColdWeapon" animSet="38" />
+      <style name="Camelot" animSet="47" />
+      <style name="ManReadingNewspaper" animSet="48" />
+      <style name="CarryBox" animSet="51" />
+      <style name="WalkTorchCivil" animSet="52" />
+      <style name="PrisonerWalkHandcuffs" animSet="55" />
+      <style name="WalkNoggingRightHand" animSet="56" />
+      <style name="AngeloRifle" animSet="58" />
+      <style name="GalanteSneaking" animSet="60" />
+      <style name="ManHandsFolded" animSet="62" />
+      <style name="FatMan" animSet="63" />
+      <style name="ManNewspaperSubaxillary" animSet="64" />
+      <style name="ManHandsInPockets" animSet="65" />
+      <style name="ManOneHandInPocket" animSet="66" />
+      <style name="ManSlowWalk" animSet="67" />
+      <style name="Homeless" animSet="68" />
+      <style name="OldMan" animSet="69" />
+      <style name="ManQuickWalk" animSet="70" />
+      <style name="ManBigSuitcase" animSet="72" />
+      <style name="WomanHeel" animSet="80" />
+      <style name="WomanHeelQuick" animSet="81" />
+      <style name="WomanHeelSlow" animSet="82" />
+      <style name="WomanHeelHandbag" animSet="83" />
+      <style name="OldWoman" animSet="84" />
+      <style name="WalkWithShovel" animSet="85" />
+      <style name="PrisonerBallSubaxillary" animSet="86" />
+      <style name="PrisonerDribling" animSet="87" />
+      <style name="PrisonerClothCrotch" animSet="88" />
+      <style name="ManUmbrellaOpen" animSet="89" />
+      <style name="ManUmbrellaClosed" animSet="90" />
+      <style name="ManBigBag" animSet="91" />
+      <style name="ManWalkHotdog" animSet="92" />
+      <style name="WalkCoughCanal" animSet="93" />
+      <style name="WomanUmbrellaOpen" animSet="94" />
+      <style name="WomanUmbrellaClosed" animSet="95" />
+      <style name="HomelessHotdog" animSet="96" />
+      <style name="VitoCleaningWindow" animSet="97" />
+      <style name="GuardBatonLaxQuick" animSet="98" />
+      <style name="GuardBatonKnockQuick" animSet="99" />
+      <style name="GuardBatonKnockSlow" animSet="100" />
+      <style name="GuardBatonBack" animSet="101" />
+      <style name="GuardBatonLaxSlow" animSet="102" />
+      <style name="PrisonerWalkHandDown" animSet="103" />
+      <style name="PrisonerFoppishWalk" animSet="104" />
+      <style name="PrisonerHandsFolded" animSet="105" />
+      <style name="PrisonerHandsAkimbo" animSet="106" />
+      <style name="WalkTorchNormal" animSet="107" />
+      <style name="ManWashingPowder" animSet="108" />
+      <style name="ManNoggin" animSet="109" />
+      <style name="ManBag" animSet="110" />
+      <style name="ManBagAndNoggin" animSet="111" />
+      <style name="WomanNoggin" animSet="112" />
+      <style name="ManPushCartCloths" animSet="113" />
+      <style name="ManPullClothsRack" animSet="114" />
+      <style name="DrunkHomeless" animSet="115" />
+      <style name="Drunk" animSet="117" />
+      <style name="WalkInSewer" animSet="118" />
+      <style name="ManHandsUp" animSet="119" />
+      <style name="WomanHandsUp" animSet="120" />
+      <style name="GangsterShopping" animSet="121" />
+      <style name="Hasis" animSet="122" />
+      <style name="PrisonerWalkHandcuffs2" animSet="123" />
+      <style name="WalkNPCEmptyNoggin" animSet="125" />
+      <style name="WalkNPCFullNoggin" animSet="126" />
+      <style name="JoeThrashed" animSet="127" />
+      <style name="WorkerBag" animSet="128" />
+      <style name="RelaxGangsterCigarette" animSet="129" />
+      <style name="SlowWalkGangster" animSet="130" />
+      <style name="SlowWalkPrisoner" animSet="131" />
+      <style name="ButcherWithHam" animSet="133" />
+      <style name="WalkTalking" animSet="134" />
+      <style name="GuardSlowWalkA" animSet="160" />
+      <style name="GuardSlowWalkB" animSet="161" />
+      <style name="HenrySneakA" animSet="162" />
+      <style name="HenrySneakB" animSet="163" />
+      <style name="ManWinterCrossHands" animSet="164" />
+      <style name="ManWinterHandsDown" animSet="165" />
+      <style name="ManWinterHoldingCoat" animSet="166" />
+      <style name="ManWinterHandsPockets" animSet="167" />
+      <style name="WomanWinterHandsJoined" animSet="168" />
+      <style name="WomanWinterCrossHands" animSet="169" />
+      <style name="WomanWinterHandCollar" animSet="170" />
+      <style name="WomanWinterHandbag" animSet="171" />
+      <style name="GuardWalkQuick" animSet="172" />
+    </common>
