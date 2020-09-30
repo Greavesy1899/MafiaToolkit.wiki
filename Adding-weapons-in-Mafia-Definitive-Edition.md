@@ -5,10 +5,10 @@ addWeapon = [[
 	ammo_ammount = 2
 	active_weapon  = game.game:GetActivePlayer():InventoryGetSelected()
 	if active_weapon == "empty" then
-		game.game:GetActivePlayer():InventoryAddWeapon(weapon_name, 2)
+		game.game:GetActivePlayer():InventoryAddWeapon(weapon_name, ammo_ammount)
 	else
 		game.game:GetActivePlayer():InventoryRemoveWeapon(active_weapon);
-		game.game:GetActivePlayer():InventoryAddWeapon(weapon_name, 2);
+		game.game:GetActivePlayer():InventoryAddWeapon(weapon_name, ammo_ammount);
 	end
 ]]
 ~~~~ 
