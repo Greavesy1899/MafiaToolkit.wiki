@@ -1,3 +1,19 @@
+# Command
+~~~~
+function weatherchange()
+    game.gfx:SetWeatherSet("WEATHERNAMEHERE", 0, 0);
+end
+
+weather = [[
+  weatherchange()
+]]
+
+unbindKey("KEYHERE")
+bindKey("KEYHERE", weather)
+~~~~
+
+# Download all images from this wiki [here](https://drive.google.com/file/d/1SQQWzTRImpGaQnYUOPhxCs1xd4xvN-a0/view?usp=sharing)
+
 # __test_all_cloud
 
 ![](https://i.imgur.com/6OeegL2.png)
