@@ -1,3 +1,15 @@
+# Command
+~~~~
+CarSpawn = [[
+	package.loaded.common.base.game_structure_console.carpls("CARNAME")
+]]
+unbindKey("KEYHERE")
+
+bindKey("KEYHERE", CarSpawn)
+~~~~
+
+# Download all images from this wiki [here](https://drive.google.com/file/d/12F_h7YLXW0pDiF7QVfrSYutU23P4_-eF/view?usp=sharing)
+
 # berkley_810
 
 ![](https://i.imgur.com/h6Ww0uX.png)
