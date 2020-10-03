@@ -38,3 +38,7 @@ Brass Knuckles | wep_knuckle_a_v1 | 102
 Wooden Plank | wep_wooden_plank_a_v1 | 103
 Crowbar | wep_crowbar_a_v1 | 104
 Pipe | wep_metal_bar_a_v1 | 105
+
+addGrenade = [[
+	game.game:GetActivePlayer():InventoryAddGrenades(2)
+]]
