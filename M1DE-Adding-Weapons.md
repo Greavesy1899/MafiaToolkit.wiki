@@ -34,6 +34,7 @@ Tommy Gun | smg_trench_a_v1 | 84
 Golden Tommy Gun | smg_trench_a_v2 | 85
 Baseball Bat | wep_baseball_bat_a_v1 | 100
 Knife | wep_knife_a_v1 | 101
-Brass Knuckles | wep_knuckle_a_v1 | 103
+Brass Knuckles | wep_knuckle_a_v1 | 102
 Wooden Plank | wep_wooden_plank_a_v1 | 103
+Crowbar | wep_crowbar_a_v1 | 104
 Pipe | wep_metal_bar_a_v1 | 105
