@@ -28,10 +28,12 @@ Golden Shotgun | sg_barker_a_v2 | 14
 Lupara | sg_lupara_a_v1 | 15
 Bolt-Action Rifle | rif_mayw_a_v1 | 32
 Pocket Revolver | rev_mast_special_a_v1 | 33
+Test Railgun | test_railgun | 34
 Golden Pocket Revolver | rev_mast_special_a_v2 | 36
 Tommy Gun | smg_trench_a_v1 | 84
 Golden Tommy Gun | smg_trench_a_v2 | 85
 Baseball Bat | wep_baseball_bat_a_v1 | 100
 Knife | wep_knife_a_v1 | 101
+Brass Knuckles | wep_knuckle_a_v1 | 103
 Wooden Plank | wep_wooden_plank_a_v1 | 103
 Pipe | wep_metal_bar_a_v1 | 105
