@@ -19,11 +19,13 @@ Then save mtl file, and merge with default.mtl
 ![](https://i.imgur.com/p9frBso.png)
 
 Modded car from Mafia 2 Classic in Mafia 2 Defintive Edition looks like chameleon, well that because Mafia 2 Definitive Edition has another paint textures.
-You need to copy all dds files from extracted original Mafia 2 Definitive Edition model and copy & replace to your extracted modded car. Copy and replace/paste entries responsible for textures in sdscontent.xml too. To do so, double click on sdscontent.xml to open sds content editor. In that editor click option Tools and then click Auto-Add files. If a warning message appears then accept it.
+You need to copy all dds files from extracted original Mafia 2 Definitive Edition model and copy & replace to your extracted modded car. Copy and replace/paste entries responsible for textures in sdscontent.xml too. To do so, double click on sdscontent.xml to open sds content editor. In that editor click option Tools and then click Auto-Add files. If a warning message appears then accept it. Then select File and click Save. Go back to cars folder and pack sds file back.
 
 ![](https://i.imgur.com/eKSws66.jpg)
 
-![](https://i.imgur.com/jRSF1qU.jpg)
+![](https://i.imgur.com/YCl3nx5.png)
+
+![](https://i.imgur.com/wfeo8kY.png)
 
 ![](https://i.imgur.com/pYl88hR.jpg)
 
