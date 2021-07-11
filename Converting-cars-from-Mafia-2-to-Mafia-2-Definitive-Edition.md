@@ -30,3 +30,7 @@ You need to copy all dds files from extracted original Mafia 2 Definitive Editio
 ![](https://i.imgur.com/pYl88hR.jpg)
 
 ![](https://i.imgur.com/fapZJvL.png)
+
+## Sounds
+
+Mafia 2 Definitive Edition uses FSB5 instead of old FSB 4 used in Mafia 2 Classic. Mafia 2 Definitive Edition can't load FSB4 type sounds, so you can't hear the car sounds. At the moment it is not known how to create new fsb5 file to make them work in game. Therefore only way to fix sounds is copying original sounds from Sound_Table folder inside original M2DE car sds and replace them in modded car sds.
