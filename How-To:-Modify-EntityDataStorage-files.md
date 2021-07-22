@@ -1,5 +1,3 @@
-# How To: Modify EntityDataStorage files
-
 ### Introduction
 An EntityDataStorage file essentially works like a container for individual 'Actor' types. The usual use-case are cars, the subway train (not supported in Toolkit) and 'City ActionPoints'. To launch the editor for this type of file, unpack one of the vehicle SDS archives. An example is `pc/sds/cars/ascot_baileys200_pha.sds`. Once you have unpacked this archive, you will notice a file called `EntityDataStorage_X.eds`. Navigate to this file inside the Game Explorer tool, and double click the file.
 
