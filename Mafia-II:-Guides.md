@@ -5,6 +5,8 @@ The Toolkit has much more functionality for these games, but sadly lack the docu
 - [How To: Modify 'EntityDataStorage' files.](https://github.com/Greavesy1899/MafiaToolkit/wiki/How-To:-Modify-EntityDataStorage-files)
 - [How To: Modify FaceFx files](https://github.com/Greavesy1899/MafiaToolkit/wiki/How-To:-Modify-FaceFx-files)
 - [How To: Modify StreamMap files (WARNING: OLD)](https://github.com/Greavesy1899/MafiaToolkit/wiki/How-To:-Use-The-'Stream-Editor')
+- [How To: Make a new car using the addon method](https://www.youtube.com/watch?v=DActfrwnsh4)
+- [How To: Unpack and pack SDS archives](https://www.youtube.com/watch?v=cysaTCxWCN0)
 
 ## Documentation
 - [Lua Information](https://github.com/Greavesy1899/MafiaToolkit/wiki/Lua-API)
