@@ -13,5 +13,11 @@ In prefab, you can specify which bone should appear and which should disappear a
 |Name| In-game name|Hash|
 |Compressor| turbo charger* | 12106080273910888173
 |A cover that covers the empty hole in the front bonnet (CoverF) prepared for the use of a compressor (turbo charger)|patch|14292558557242094545
+|Tuning exhaust pipe|exhaust_custom|18372867944253488233
+|Regular exhaust pipe|exhaust|189497943304751829
 
-*turbo charger have also children bone named cack (2069096710730426319)
+*turbo charger have also children bone named cack (yes, misspelled) (2069096710730426319) or clack (16727875018823453491)
+
+* Additional information
+
+If you're going to delete compressor and custom exhaust make sure to delete bones (with meshes) from model too, otherwise these parts will appear always, i.e. regardless of the level of tuning.
