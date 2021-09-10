@@ -9,7 +9,7 @@ Axes Glow - glow based on the position of axes, change position/rotation of cert
 To enable destroy effect and axes glow you need to add a new LightInit. 
 Attention! If your new light bone will NOT be added to LightInit then your light bone will be undestroyable and only polygon glow will work (of course only if polygons have a specific ID)!
 
-* Car lights and their ID's and hashes
+* Car lights and their ID's/hashes
 
 I have compiled the list based on the original game cars (by 2K Czech). If you edit someone else's mod you can encounter different names that they're not mentioned here.
 
