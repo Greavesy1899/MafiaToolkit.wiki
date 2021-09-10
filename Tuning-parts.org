@@ -7,6 +7,7 @@ In prefab, you can specify which bone should appear and which should disappear a
 |Name|Meaning|
 |Hashes4|which bone should appear while tuning level 3 is being installed in the vehicle|
 |Hashes5|which bone should disappear while tuning level 3 is being installed in the vehicle|
+|Hash1|hash of custom exhaust bone|
 
 * Bone names
 
