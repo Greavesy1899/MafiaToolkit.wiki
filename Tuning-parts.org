@@ -1,0 +1,17 @@
+* Introducing
+
+Mafia 2 game have a tuning system in cars. The player can go to the body shop and modify the performance of his vehicle by adding a compressor and so on.
+In prefab, you can specify which bone should appear and which should disappear after installation of the compressor (Tuning Level 3).
+
+
+|Name|Meaning|
+|Hashes4|which bone should appear while tuning level 3 is being installed in the vehicle|
+|Hashes5|which bone should disappear while tuning level 3 is being installed in the vehicle|
+
+* Bone names
+
+|Name| In-game name|Hash|
+|Compressor| turbo charger* | 12106080273910888173
+|A cover that covers the empty hole in the front bonnet (CoverF) prepared for the use of a compressor (turbo charger)|patch|14292558557242094545
+
+*turbo charger have also children bone named cack (2069096710730426319)
