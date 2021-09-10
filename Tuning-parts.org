@@ -16,7 +16,7 @@ In prefab, you can specify which bone should appear and which should disappear a
 |Tuning exhaust pipe|exhaust_custom|18372867944253488233
 |Regular exhaust pipe|exhaust|189497943304751829
 
-*turbo charger have also children bone named cack (yes, misspelled) (2069096710730426319) or clack (16727875018823453491)
+*turbo charger have also children bone named cack (2069096710730426319) or clack (16727875018823453491)
 
 * Additional information
 
