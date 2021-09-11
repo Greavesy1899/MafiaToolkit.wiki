@@ -1,7 +1,7 @@
 * Introducing
 Exhaust smoke emitters positions are specified by position and rotation of dummies in frameresource
 
-* Adding new exhaust smoke emitter and deleting existing exhaust smoke emitter
+* Adding/deleting exhaust smoke emitters
 
 Go to InitData, then open OtherInitData and finally open ExhaustEmitters collection.
 Inside collection you can delete or add hashes of dummies names.
