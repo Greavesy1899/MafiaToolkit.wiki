@@ -24,6 +24,13 @@ It works for all data present in the 'Explorer' tab, and also allows the user to
 
 ![Example of Search Functionality](https://i.gyazo.com/09dd6917f20b8057ef3761be836d2556.gif)
 
+### Wwise Editor
+This new editor allows you to edit all of the Wwise sound files (.PCK & .BNK) found in the Mafia 3 and Mafia: Definitive Edition games, thus allowing you to replace, delete and import sound files, edit their properties and create completely new and custom audio for the games. A wiki page explaining the full process of editing these files will be available soon.
+
+![Audio container editor](https://i.imgur.com/b41cxJS.jpeg)
+
+![Audio properties editor](https://i.imgur.com/YUsqwrA.jpg)
+
 ### Oodle DLL Resolver
 The Toolkit no longer requires the user to manually move the DLL named 'oo2core_8_win64.dll'. From update 2.22, the Toolkit will automatically try and use the DLL from the games root folder.
 
