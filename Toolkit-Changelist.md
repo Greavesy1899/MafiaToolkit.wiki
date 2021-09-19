@@ -25,7 +25,7 @@ It works for all data present in the 'Explorer' tab, and also allows the user to
 ![Example of Search Functionality](https://i.gyazo.com/09dd6917f20b8057ef3761be836d2556.gif)
 
 ### Wwise Editor
-This new editor allows you to edit all of the Wwise sound files (.PCK & .BNK) found in the Mafia 3 and Mafia: Definitive Edition games, thus allowing you to replace, delete and import sound files, edit their properties and create completely new and custom audio for the games. A wiki page explaining the full process of editing these files will be available soon.
+This new editor allows you to edit all of the Wwise sound files (.PCK & .BNK) found in the Mafia 3 and Mafia: Definitive Edition games, thus allowing you to replace, delete and import sound files, edit their properties and create completely new and custom audio for the games. You can check out the Wwise documentation [here](https://github.com/Greavesy1899/MafiaToolkit/wiki/Audiokinetic-Wwise).
 
 ![Audio container editor](https://i.imgur.com/b41cxJS.jpeg)
 
