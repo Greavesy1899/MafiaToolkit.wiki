@@ -24,6 +24,7 @@ Each of the HIRC Objects contains specific configuration and is linked to anothe
 Contains information about the playtime and tempo of a Wem. It can be used to play specific parts of a Wem, without having to trim and import a new one.
 
 - Music Track
+
 This object is used to assign Wems to the Music Segment object. It also stores information about transition effects.
 
 - Music Sequence
