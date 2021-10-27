@@ -1,12 +1,12 @@
 # Version 2.22
-**Released 12th September 2021**
+**Released 27th October 2021**
 
 ### Update Pop-up
 This update introduces a new way for users to check what a new update includes:
 
 ![An example of the update pop-up box](https://i.imgur.com/QjYugF2.png)
 
-Pressing 'OK' will link you to this page, and pressing 'Cancel' will continue with usual Toolkit functionality and this is only presented once per update. The reason for this introduction is because some changes are easier to present with videos or screenshots, and to showcase new features which previously have gone unnoticed. 
+Pressing 'OK' will link you to this page (then start the Toolkit), and pressing 'Cancel' will continue with usual Toolkit functionality. This is only presented once per update. The reason for this introduction is because some changes are easier to present with videos or screenshots, and to showcase new features which previously have gone unnoticed. 
 
 ### SDS Packing Improves:
 The Toolkit has had a problematic time when packing SDS with compression enabled. In 2.22, we now have the ability to calculate the 'compression ratio' during a repack. If the ratio is greater than a given number (between 0.0 and 1.0) it is compressed and stored. If it fails to be greater than the user-set value, it's not compressed. This seems to improve the SDS Packing for all games. Users can change the 'compression ratio' by going into Settings -> SDS -> Compression Ratio. It has replaced the old 'Uncompressed' or 'Compressed' drop down box. The default value is 0.9.
@@ -41,7 +41,7 @@ The Toolkit no longer requires the user to manually move the DLL named 'oo2core_
 Improved FrameResource code, rewritten 'FrameObjectLight' and also fixed a bug when trying to duplicate an object of this type. It should be easier to try and understand the properties of this object.
 
 ### Exception Window:
-With Toolkit version 2.20, we lost the exception window on release builds. This caused problems with users not knowing if a bug or crash was hit. Feel free to send crashes into the Toolkit discord. We're always happy to try and fix any exceptions or crashes.
+With Toolkit version 2.20, we lost the exception window on release builds. This caused problems with users not knowing if a bug or crash was hit. I've added a custom Toolkit exception window to catch these, and prompt the user if an error occurs. Please feel free to send crashes into the Toolkit discord. We're always happy to try and fix any exceptions or crashes.
 
 ### Bug Fixes:
 - Fixed a bug where 'boolean' values in the Table Editor will be incorrect stored in a file, resulting in a broken file upon saving.
