@@ -61,3 +61,18 @@
 # vitvov3
 ![](https://i.imgur.com/zOEQl6G.jpg)
 
+# vitbik
+![](https://i.imgur.com/DxKflEN.jpg)
+
+# vitcow
+![](https://i.imgur.com/6PUs7O5.jpg)
+
+# vitreb
+![](https://i.imgur.com/nI4dova.jpg)
+
+# vitschool
+![](https://i.imgur.com/wJyg7t7.jpg)
+
+# vittux
+![](https://i.imgur.com/9KZXtuH.jpg)
+
