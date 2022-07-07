@@ -1,0 +1,142 @@
+* Introduction
+
+All the wheel models are in the cars_universal.sds file (pc/sds/cars), you can add your own wheel models, but at the moment it is not possible to add custom wheel models to the body shop, so in this case there are two ways - editing the EntityDataStorage file of selected vehicle or using a lua script.
+
+** Lua Script for wheel changing is available [[https://drive.google.com/file/d/1J12vjPyWMvQoaXacoVBKPgYTqkJVEt0a/view?usp=sharing][HERE]]
+
+Script must be used when player is in the vehicle.
+ 
+In place of wheel_civ01, enter your wheel name.
+
+The first part of the script is responsible for the front wheels and the second part of the script is responsible for the rear wheels.
+
+DelayBuffer needs to be used here to avoid game crashes.
+
+
+* Vanilla car wheels list
+
+The following list includes wheel models that can be found in original game files.
+
+** wheel_civ01
+
+[[https://i.imgur.com/XbZ7zs7.jpg]]
+
+*Galahad Tiara*
+
+** wheel_civ02
+
+[[https://i.imgur.com/kmWDmcW.jpg]]
+
+*Galahad Silver Band*
+
+** wheel_civ03
+
+[[https://i.imgur.com/Jka1tax.jpg]]
+
+*Speedstone Diabolic*
+
+** wheel_civ04
+
+[[https://i.imgur.com/uMEqtQN.jpg]]
+
+*Dunniel Spinner*
+
+** wheel_civ05
+
+[[https://i.imgur.com/qIdwynD.jpg]]
+
+*Dunniel Black Rook*
+
+** wheel_civ06
+
+[[https://i.imgur.com/hhAtn2k.jpg]]
+
+*Galahad Coronet*
+
+** wheel_civ07
+
+[[https://i.imgur.com/zILwjUw.jpg]]
+
+*Speedstone Alpha*
+
+** wheel_civ08
+
+[[https://i.imgur.com/iqgVyEp.jpg]]
+
+*Speedstone Beta*
+
+** wheel_civ09
+
+[[https://i.imgur.com/Wfj6Xd3.jpg]]
+
+*Speedstone Top Speed*
+
+** wheel_civ09_hot
+
+[[https://i.imgur.com/ai9h6y2.jpg]]
+
+*Speedstone Top Speed (version used in Hot Rod)*
+
+** wheel_civ10
+
+[[https://i.imgur.com/evN7evP.jpg]]
+
+*Galahad Gold Crown*
+
+** wheel_civ11
+
+[[https://i.imgur.com/hvAhJM9.jpg]]
+
+*Speedstone Pacific*
+
+** wheel_civ11_hot
+
+[[https://i.imgur.com/YSkwQCA.jpg]]
+
+*Speedstone Pacific (version used in Hot Rod)*
+
+** wheel_hank_f
+
+[[https://i.imgur.com/AroOVG9.jpg]]
+
+*Front Hank B Truck wheel*
+
+** wheel_hank_r
+
+[[https://i.imgur.com/LXqIwDJ.jpg]]
+
+*Rear Hank B Truck wheel*
+
+** wheel_jeep
+
+[[https://i.imgur.com/oBw2o4h.jpg]]
+
+*Jeep wheel*
+
+If you want to use this wheel in another car than Jeep, then copy jeep_wheel texture and paste into cars_universal.sds.
+
+Otherwise wheel gonna be black or invisible.
+
+
+** wheel_sport
+
+[[https://i.imgur.com/ThW5t9M.jpg]]
+
+*Paytone Mistyhawk*
+
+** wheel_truckciv01
+
+[[https://i.imgur.com/FGhADUY.jpg]]
+
+*Front wheel used in truck vehicles*
+
+** wheel_truckciv02
+
+[[https://i.imgur.com/MW4wNwc.jpg]]
+
+*Rear wheel used in truck vehicles*
+
+
+
+
+
