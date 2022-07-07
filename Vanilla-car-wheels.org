@@ -12,6 +12,8 @@ The first part of the script is responsible for the front wheels and the second 
 
 DelayBuffer needs to be used here to avoid game crashes.
 
+Script by pepa.kopinec
+
 
 * Vanilla car wheels list
 
