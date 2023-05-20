@@ -44,7 +44,7 @@ Here are all the voice codes
 * 909 - VendorTara, VendorTaraGossip, VendorTaraSpecial --Irish Bar
 * 910 - VendorMoto, VendorMotoGossip, VendorMotoSpecial --Biker Bar
 * 911 - VendorLone, VendorLoneGossip, VendorLoneSpecial --Alone Star Bar
-* 912 - VendorDeli,VendorDeliGossip, VendorDeliSpecial
+* 912 - VendorDeli, VendorDeliGossip, VendorDeliSpecial
 * 913 - VendorIllia, VendorIlliaGossip, VendorIlliaSpecial
 * 914 - VendorCloth, VendorClothGossip, VendorClothSpecial
 * 915 - VendorClothL, VendorClothLGossip, VendorClothLSpecial
