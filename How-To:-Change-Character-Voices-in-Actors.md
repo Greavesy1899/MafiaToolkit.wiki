@@ -2,8 +2,8 @@ Here are all the voice codes
 * codes - name
 * 1 - vito
 * 2 - joe, extraja
-* 3 - henry, Harry
-* 4 - Giuseppe
+* 3 - henry, Harry, HarryGossip
+* 4 - Giuseppe, GiuseppeGossip
 * 5 - 5?
 * 6 - Brusky
 * 7 - Derek
@@ -33,23 +33,23 @@ Here are all the voice codes
 * 116 - chinese --civil
 * 117 - black --civil
 * 118 - biker, battlegreaser --gangsta
-* 901 - VendorFred
-* 902 - VendorMalt --Falcone Bar
-* 903 - VendorMona
+* 901 - VendorFred, VendorFredGossip
+* 902 - VendorMalt, VendorMaltGossip --Falcone Bar
+* 903 - VendorMona, VendorMonaGossip
 * 904 - 904?
-* 905 - VendorSpray
-* 906 - VendorEstate --Richard Beck
-* 907 - VendorGuns
-* 908 - VendorFast
-* 909 - VendorTara --Irish Bar
-* 910 - VendorMoto --Biker Bar
-* 911 - VendorLone --Alone Star Bar
-* 912 - VendorDeli
-* 913 - VendorIllia
-* 914 - VendorCloth
-* 915 - VendorClothL
+* 905 - VendorSpray, VendorSprayGossip
+* 906 - VendorEstate, VendorEstateGossip --Richard Beck
+* 907 - VendorGuns, VendorGunsGossip, VendorGunsSpecial
+* 908 - VendorFast, VendorFastGossip, VendorFastSpecial
+* 909 - VendorTara, VendorTaraGossip, VendorTaraSpecial --Irish Bar
+* 910 - VendorMoto, VendorMotoGossip, VendorMotoSpecial --Biker Bar
+* 911 - VendorLone, VendorLoneGossip, VendorLoneSpecial --Alone Star Bar
+* 912 - VendorDeli,VendorDeliGossip, VendorDeliSpecial
+* 913 - VendorIllia, VendorIlliaGossip, VendorIlliaSpecial
+* 914 - VendorCloth, VendorClothGossip, VendorClothSpecial
+* 915 - VendorClothL, VendorClothLGossip, VendorClothLSpecial
 * 916 - 916?
-* 917 - VendorGas
+* 917 - VendorGas, VendorGasGossip, VendorGasSpecial
 
 
 game.speech:LoadStage(1) -- loading stage for Sicilian voices
