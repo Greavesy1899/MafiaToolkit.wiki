@@ -1,7 +1,5 @@
-How to change character voices in Actors_xx.act
-
 Here are all the voice codes
-codes - name
+* codes - name
 * 1 - vito
 * 2 - joe, extraja
 * 3 - henry, Harry
