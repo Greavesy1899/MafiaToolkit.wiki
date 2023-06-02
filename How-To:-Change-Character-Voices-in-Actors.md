@@ -14,9 +14,9 @@ Here are all the voice codes
 * 12 - williams
 * 13 - rtr, extra --DLCJimmy
 * 14 - corporal
-* 15 - eddie
-* 16 - rocco --marco
-* 17 - gary --gary for melee
+* 15 - eddie dlc_ja
+* 16 - rocco --marco dlc_ja
+* 17 - gary --gary for melee dlc_ja
 * 101 - m02_collector for dialog
 * 102 - 102?
 * 106 - default --man voices, taxi driver
