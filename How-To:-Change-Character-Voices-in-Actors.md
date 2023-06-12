@@ -60,4 +60,4 @@ game.speech:LoadStage(1) -- loading stage for Sicilian voices
 Lua Scripts to Enable Speech at runtime.
 game.speech:LoadDistrictVarious("name") or game.speech:LoadScriptDistrict("name")
 
-![](https://imgur.com/e1Gm1sn)
+![Human Data](https://i.imgur.com/e1Gm1sn.png)
