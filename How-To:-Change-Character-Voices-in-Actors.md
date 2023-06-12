@@ -57,9 +57,7 @@ game.speech:LoadStage(1) -- loading stage for Sicilian voices
 * 201 - battle2 --Sicilian Black Shirt
 * 202 - battle1 --Sicilian Rebel
 
-
 Lua Scripts to Enable Speech at runtime.
 game.speech:LoadDistrictVarious("name") or game.speech:LoadScriptDistrict("name")
 
-
-Written by Andre Davis#4796
+![](https://imgur.com/e1Gm1sn)
