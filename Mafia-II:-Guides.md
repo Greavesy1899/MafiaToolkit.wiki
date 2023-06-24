@@ -17,3 +17,4 @@ The Toolkit has much more functionality for these games, but sadly lack the docu
 - [AnimSet Styles](https://github.com/Greavesy1899/MafiaToolkit/wiki/SetAnimStyle)
 - [Texture Formats](https://github.com/Greavesy1899/MafiaToolkit/wiki/Texture-File-Formats)
 - [BoneIDs](https://github.com/Greavesy1899/MafiaToolkit/wiki/Mafia-II:-BoneIDs)
+- [Hash codes for Archetypes Melee in Actors_0.act](https://github.com/Greavesy1899/MafiaToolkit/wiki/Hash-codes-for-Archetypes-Melee-in-Actors_0.act)
