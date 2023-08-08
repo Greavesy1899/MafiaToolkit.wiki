@@ -1,5 +1,5 @@
 You can change the melee archetype with the lua command entityHuman:SetMeleeArchetype("name") or change the default melee archetype in the Actors_0.act
-Actors for traffic type human in city_univers.sds
+* Actors for traffic type human in city_univers.sds
 * EntityDataStorage_82 - civilian italians
 * EntityDataStorage_83 - civilian workers
 * EntityDataStorage_84 - civilian blacks
