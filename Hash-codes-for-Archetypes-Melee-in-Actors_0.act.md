@@ -1,24 +1,24 @@
 You can change the melee archetype with the lua command entityHuman:SetMeleeArchetype("name") or change the default melee archetype in the Actors_0.act
 Actors for traffic type human in city_univers.sds
-*EntityDataStorage_82 - civilian italians
-*EntityDataStorage_83 - civilian workers
-*EntityDataStorage_84 - civilian blacks
-*EntityDataStorage_85 - civilian chinese
-*EntityDataStorage_86 - policemans
-*EntityDataStorage_87 - gangsters italians clemente
-*EntityDataStorage_88 - gangsters italians vinci
-*EntityDataStorage_89 - gangsters italians falcone
-*EntityDataStorage_90 - gangsters chinese
-*EntityDataStorage_91 - gangsters irish
-*EntityDataStorage_92 - gangsters bikers
-*EntityDataStorage_93 - gangsters blacks bombers
-*EntityDataStorage_94 - civilian, taxi drivers, homeless default --man voices
-*EntityDataStorage_95 - all civilians with a female voice, default --woman voices
-*EntityDataStorage_96 - civilian irish
-*-- for players
-*EntityDataStorage_97 - player dlc joe
-*EntityDataStorage_98 - player vito
-*EntityDataStorage_99 - player dlc jimmy
+* EntityDataStorage_82 - civilian italians
+* EntityDataStorage_83 - civilian workers
+* EntityDataStorage_84 - civilian blacks
+* EntityDataStorage_85 - civilian chinese
+* EntityDataStorage_86 - policemans
+* EntityDataStorage_87 - gangsters italians clemente
+* EntityDataStorage_88 - gangsters italians vinci
+* EntityDataStorage_89 - gangsters italians falcone
+* EntityDataStorage_90 - gangsters chinese
+* EntityDataStorage_91 - gangsters irish
+* EntityDataStorage_92 - gangsters bikers
+* EntityDataStorage_93 - gangsters blacks bombers
+* EntityDataStorage_94 - civilian, taxi drivers, homeless default --man voices
+* EntityDataStorage_95 - all civilians with a female voice, default --woman voices
+* EntityDataStorage_96 - civilian irish
+* -- for players
+* EntityDataStorage_97 - player dlc joe
+* EntityDataStorage_98 - player vito
+* EntityDataStorage_99 - player dlc jimmy
 
 I will show you how to change the melee archetype npcs in Actors_0_act, the melee archetype will be included in the characteristics of a npcs by default.
 * Hash Codes - Names
