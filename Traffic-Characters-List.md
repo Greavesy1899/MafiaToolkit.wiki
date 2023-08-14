@@ -97,3 +97,23 @@
 # ccisni2.sds
 
 ![](https://i.imgur.com/laT9qd4.png)
+
+# cdel1.sds
+
+![](https://i.imgur.com/HZ5jWxt.png)
+
+# cdel2.sds
+
+![](https://i.imgur.com/3F7OqfF.png)
+
+# cdel3.sds
+
+![](https://i.imgur.com/OJpuuUN.png)
+
+# cdel4.sds
+
+![](https://i.imgur.com/6NxvkBG.png)
+
+# cdel5.sds
+
+![](https://i.imgur.com/J81Uulb.png)
