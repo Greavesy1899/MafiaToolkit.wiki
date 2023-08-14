@@ -237,3 +237,19 @@
 # citga2c.sds
 
 ![](https://i.imgur.com/l8CjIoW.png)
+
+# citga2f.sds
+
+![](https://i.imgur.com/59FAwS7.png)
+
+# citga2v.sds
+
+![](https://i.imgur.com/05yOipT.png)
+
+# citga3c.sds
+
+![](https://i.imgur.com/6wgENng.png)
+
+# citga3f.sds
+
+![](https://i.imgur.com/CeobCgv.png)
